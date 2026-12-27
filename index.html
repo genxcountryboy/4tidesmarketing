@@ -72,7 +72,7 @@ dl{margin:0}dt{font:600 21px/1.25 Gabarito,sans-serif}dd{margin:4px 0 0;color:#c
 .cta{background:var(--surf);color:#041b3b}
 .cta .in{display:flex;flex-wrap:wrap;gap:28px 64px;align-items:center;justify-content:space-between}
 .cta p{margin-top:12px;font-size:18px}
-#mail{background:var(--deep);color:var(--foam);overflow-wrap:anywhere}
+#mail{overflow-wrap:anywhere}
 footer{background:var(--deep);padding:26px max(5vw,18px)}footer div{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
 @media(max-width:600px){.hero{background:#06244f}.hero>svg{top:auto;height:480px}.birds{display:none}}
 .sub .birds{display:none}.sub{min-height:430px}.sub .say p{max-width:21em}.sub .say{padding-block:clamp(20px,5vh,48px) 170px}.sub h1{font-size:clamp(36px,5vw,56px)}
@@ -86,10 +86,10 @@ footer{background:var(--deep);padding:26px max(5vw,18px)}footer div{display:flex
 #name{background:var(--ocean)}#name svg{display:block;width:100%;height:170px;overflow:visible}
 #name p{margin-top:16px;font-size:19px}.turns{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:10px 0 36px;font-weight:600;color:var(--shallow);text-align:center}
 @media(max-width:600px){#name svg{height:100px}.turns{font-size:15px}}
-#write{background:var(--shallow);color:var(--ink)}#write .in{display:grid;grid-template-columns:1fr 1fr;gap:40px 72px;align-items:start}
-#write ul{margin:18px 0 0;padding-left:20px}#write li{margin-top:10px}
-.card{background:var(--deep);color:var(--foam);padding:32px;border-radius:10px}.card p{margin:12px 0 22px}.card #mail{background:var(--foam);color:var(--deep)}
-@media(max-width:820px){#write .in{grid-template-columns:1fr}}
+#write,#team{background:var(--shallow);color:var(--ink)}#write .in,#team .in{display:grid;grid-template-columns:1fr 1fr;gap:40px 72px;align-items:start}
+#write ul,#team ul{margin:18px 0 0;padding-left:20px}#write li,#team li{margin-top:10px}
+.card{background:var(--deep);color:var(--foam);padding:32px;border-radius:10px}.card p{margin:12px 0 22px}.card .btn{background:var(--foam);color:var(--deep)}.card .btn:hover{background:var(--shallow)}
+@media(max-width:820px){#write .in,#team .in{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -299,7 +299,48 @@ footer{background:var(--deep);padding:26px max(5vw,18px)}footer div{display:flex
 <div class="card"><h2>Email us</h2><p>Tell us what you're working on.</p><div id="reach"><a id="mail" class="btn" href="mailto:4TidesMarketing@gmail.com">4TidesMarketing@gmail.com</a></div></div>
 </div></section>
 </main>
-<footer><div class="in"><span>© 2026 4 Tides Marketing</span><span>Oregon Coast</span></div></footer>
+<main data-p="files" hidden>
+<div class="hero sub">
+<svg viewBox="0 290 1440 450" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky-files" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06244f"/><stop offset=".6" stop-color="#1259a8"/><stop offset="1" stop-color="#5db1e4"/></linearGradient>
+<linearGradient id="sea-files" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f9bdc"/><stop offset="1" stop-color="#0b4a94"/></linearGradient>
+<linearGradient id="rock-files" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d5593"/><stop offset="1" stop-color="#06244f"/></linearGradient>
+<radialGradient id="halo-files"><stop offset="0" stop-color="#d8f1ff" stop-opacity=".5"/><stop offset="1" stop-color="#d8f1ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1440" height="600" fill="url(#sky-files)"/>
+<g fill="#dff3ff"><circle cx="760" cy="70" r="1.6"/><circle cx="905" cy="150" r="1.3"/><circle cx="1010" cy="60" r="2"/><circle cx="1330" cy="90" r="1.6"/><circle cx="1390" cy="230" r="1.4"/><circle cx="640" cy="120" r="1.3"/><circle cx="300" cy="50" r="1.5"/><circle cx="1090" cy="250" r="1.4"/><circle cx="470" cy="80" r="1.2"/><circle cx="130" cy="150" r="1.4"/></g>
+<circle cx="1200" cy="190" r="190" fill="url(#halo-files)"/><circle cx="1200" cy="190" r="62" fill="#eefaff"/>
+<g fill="#cfe9f7"><circle cx="1180" cy="172" r="13"/><circle cx="1220" cy="205" r="18"/><circle cx="1190" cy="222" r="7"/></g>
+<path d="M0 560C120 520 210 536 300 505S470 520 560 548 700 552 760 562V600H0Z" fill="#2c7cc0"/>
+<path d="M0 582C90 560 170 566 250 552S420 570 520 588V610H0Z" fill="#1b62a6"/>
+<rect y="586" width="1440" height="274" fill="url(#sea-files)"/>
+<g fill="#e4f6ff"><rect x="1128" y="598" width="144" height="4" rx="2"/><rect x="1150" y="614" width="122" height="5" rx="2.5" opacity=".85"/><rect x="1110" y="632" width="150" height="5" rx="2.5" opacity=".7"/><rect x="1160" y="652" width="104" height="6" rx="3" opacity=".6"/><rect x="1124" y="674" width="126" height="6" rx="3" opacity=".45"/></g>
+<path d="M596 640C606 596 618 566 634 540S660 498 676 506 700 540 712 578 728 620 734 640Z" fill="url(#rock-files)"/><path d="M676 506C692 512 704 552 712 578S728 620 734 640H712C706 596 694 548 676 506Z" fill="#4b93cd"/>
+<path d="M764 664C770 590 784 520 804 454 816 410 836 372 860 364S900 372 916 388 944 440 956 496 978 610 986 664Z" fill="url(#rock-files)"/><path d="M886 370C908 378 930 408 944 446S978 610 986 664H950C948 580 930 450 886 370Z" fill="#4b93cd"/><path d="M838 380C852 366 882 360 904 376 890 380 880 392 866 388S848 390 838 380Z" fill="#7cc0ea"/>
+<path d="M826 460C836 510 822 560 834 640M880 440C872 520 896 570 886 650" stroke="#06244f" stroke-width="5" fill="none" opacity=".55"/>
+<path d="M1004 656C1010 620 1022 588 1040 574S1072 584 1082 610 1096 640 1100 656Z" fill="url(#rock-files)"/><path d="M1052 574C1070 580 1078 600 1082 610S1096 640 1100 656H1080C1076 624 1068 594 1052 574Z" fill="#4b93cd"/>
+<g fill="none" stroke="#f1faff" stroke-width="5" stroke-linecap="round"><path d="M588 642C630 634 690 648 742 640"/><path d="M752 666C820 654 920 674 998 662"/><path d="M996 658C1030 650 1070 664 1108 656"/></g>
+<g class="birds" transform="translate(320 40)" fill="none" stroke="#eaf7ff" stroke-width="3.5" stroke-linecap="round"><path d="M690 330q12-12 22 0q10-12 22 0"/><path d="M742 296q9-9 17 0q8-9 17 0"/></g>
+<g class="w1"><path d="M-60 716C80 680 190 740 340 712S600 680 760 712 1020 742 1180 708 1380 690 1500 714V860H-60Z" fill="#1c6dba"/><path d="M-60 716C80 680 190 740 340 712S600 680 760 712 1020 742 1180 708 1380 690 1500 714" fill="none" stroke="#a9dcf5" stroke-width="4"/></g>
+<g class="w2"><path d="M-60 786C60 756 220 806 380 776S640 760 800 790 1080 806 1220 774 1420 766 1500 784V870H-60Z" fill="#f1faff"/><path d="M-60 800C60 772 220 820 380 792S640 776 800 806 1080 820 1220 790 1420 782 1500 800V870H-60Z" fill="#0b4a94"/></g>
+<rect y="850" width="1440" height="20" fill="#0b4a94"/>
+</svg>
+<header>
+<a class="name" href="#home"><img src="logo-light.png" alt="4 Tides Marketing" width="195" height="62"></a>
+<nav aria-label="Main"><a href="#services">What we do</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<div class="say">
+<h1>Team files</h1>
+<p>Our private folder, for the 4 Tides team.</p>
+</div>
+</div>
+<section class="band" id="team"><div class="in">
+<div><h2>How to get in</h2><ul><li>Sign in with the Google account your invite was sent to.</li><li>If it says "You need access," you're probably in a different Google account. Switch accounts and try again.</li><li>Still stuck? Email us and we'll sort it out.</li></ul></div>
+<div class="card"><h2>Team folder</h2><p>Opens in Google Drive. Only people we've invited can see it.</p><a class="btn" href="https://drive.google.com/drive/folders/1T84iwUJAN7TZizfsTnjXZZRgtybidYru" target="_blank" rel="noopener noreferrer">Open the team folder</a></div>
+</div></section>
+</main>
+<footer><div class="in"><span>© 2026 4 Tides Marketing</span><a href="#files">Team files</a><span>Oregon Coast</span></div></footer>
 <script>
 {
 const person = (skin, shirt) => `<path d="M22 214c4-50 26-70 58-70s54 20 58 70z" fill="${shirt}"/><rect x="68" y="118" width="24" height="36" rx="10" fill="${skin}"/><circle cx="80" cy="98" r="31" fill="${skin}"/><path d="M48 96c-2-32 18-44 34-43 20 0 33 16 30 41-10-6-14-16-18-22-10 12-30 14-46 24z" fill="#0a2140"/>`;
