@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4 Tides Marketing</title>
+<meta name="description" content="Short video and clipping from the southern Oregon Coast. We turn podcasts, streams and business footage into short videos for TikTok, Reels and YouTube Shorts.">
+<meta property="og:title" content="4 Tides Marketing">
+<meta property="og:description" content="Short video and clipping from the southern Oregon Coast. We turn podcasts, streams and business footage into short videos for TikTok, Reels and YouTube Shorts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+/* Brand colors: change them here and the whole site follows */
+:root{color-scheme:dark;--deep:#06244f;--ocean:#0b4a94;--surf:#2f8fd6;--shallow:#a9dcf5;--foam:#f1faff;--ink:#0a2140}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--deep);color:var(--foam);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.name{font-family:Gabarito,system-ui,sans-serif;font-weight:800;line-height:1.06;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.6vw,48px)}h3{font-size:22px;line-height:1.2}
+p{margin:0;max-width:62ch}a{color:inherit}
+.band{padding:clamp(56px,8vw,104px) max(5vw,18px)}.in{max-width:1180px;margin:auto}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:6px;background:var(--foam);color:var(--deep);font-weight:600;text-decoration:none}
+.btn:hover{background:var(--shallow)}
+:focus-visible{outline:3px solid var(--shallow);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+nav [aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:7px}
+.hero{position:relative;min-height:min(860px,96vh);display:flex;flex-direction:column;overflow:hidden;background:#0b3c7c}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero header,.hero .say{position:relative;width:100%;max-width:1260px;margin:0 auto;padding-inline:max(3vw,18px)}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 28px;padding-block:18px}
+.name{font-size:25px;text-decoration:none}
+nav{display:flex;gap:24px}nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.say{padding-top:clamp(28px,7vh,84px);padding-bottom:300px}
+h1{font-size:clamp(38px,6vw,68px);max-width:11.5em}
+.say p{font-size:19px;max-width:33em;margin:20px 0 28px}
+.w1{animation:sway 13s ease-in-out infinite alternate}.w2{animation:sway 9s ease-in-out infinite alternate-reverse}
+@keyframes sway{from{transform:translateX(-26px)}to{transform:translateX(26px)}}
+@media(max-width:600px){nav{gap:18px;font-size:16px}.say{padding-bottom:270px}.say p{font-size:18px}}
+#work{background:var(--ocean);padding-top:clamp(40px,6vw,72px)}
+#work .top{display:grid;grid-template-columns:1.1fr 1fr;gap:20px 56px;align-items:end}
+.tide{position:relative;margin-top:36px;display:grid;grid-template-columns:repeat(4,1fr);gap:0 32px}
+.tide svg{grid-column:1/-1;width:100%;height:150px;overflow:visible}
+.tide div p{margin-top:8px;color:#dff1fb}
+.tide small{display:block;font-size:15px;font-weight:600;color:var(--shallow);margin-bottom:4px}
+@media(max-width:820px){#work .top{grid-template-columns:1fr}.tide{grid-template-columns:1fr 1fr;gap:28px}.tide svg{height:90px}}
+@media(max-width:520px){.tide{grid-template-columns:1fr}}
+#clips{background:var(--foam);color:var(--ink)}
+#clips p{margin-top:14px}
+.reel{position:relative;height:64px;margin:40px 0 0;border-radius:6px;background:repeating-linear-gradient(90deg,#b9dcf0 0 3px,#d5ebf7 3px 9px)}
+.reel i{position:absolute;top:-6px;bottom:-6px;border-radius:5px;background:var(--ocean)}
+.time{display:flex;justify-content:space-between;font-size:15px;margin-top:12px}
+.cut{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2.4vw,32px);margin-top:30px}
+figure{margin:0}figure svg{display:block;width:100%;border-radius:12px}
+figcaption{margin-top:10px;font-weight:600;line-height:1.35}figcaption span{display:block;font-weight:400;font-size:15px}
+.note{font-size:15px}
+@media(max-width:700px){.cut{grid-template-columns:1fr 1fr}}
+#how{background:var(--shallow);color:var(--ink)}
+ol{list-style:none;counter-reset:s;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+ol li{counter-increment:s;border-top:4px solid var(--ocean);padding-top:16px}
+ol li::before{content:counter(s);font:800 44px/1 Gabarito,sans-serif;color:var(--ocean)}
+ol h3{margin:10px 0 6px}
+@media(max-width:820px){ol{grid-template-columns:1fr 1fr}}@media(max-width:480px){ol{grid-template-columns:1fr;gap:26px}}
+#us{background:var(--deep)}
+#us .in{display:grid;grid-template-columns:1fr 1fr;gap:44px 72px}
+#us h2+p{margin-top:18px}#us p+p{margin-top:14px}
+dl{margin:0}dt{font:600 21px/1.25 Gabarito,sans-serif}dd{margin:4px 0 0;color:#cfe6f5}dd+dt{margin-top:20px;padding-top:20px;border-top:1px solid #2a5d98}
+@media(max-width:820px){#us .in{grid-template-columns:1fr}}
+.cta{background:var(--surf);color:#041b3b}
+.cta .in{display:flex;flex-wrap:wrap;gap:28px 64px;align-items:center;justify-content:space-between}
+.cta p{margin-top:12px;font-size:18px}
+#mail{background:var(--deep);color:var(--foam);overflow-wrap:anywhere}
+footer{background:var(--deep);padding:26px max(5vw,18px)}footer div{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+@media(max-width:600px){.hero{background:#06244f}.hero>svg{top:auto;height:480px}.birds{display:none}}
+.sub{min-height:430px}.sub .say p{max-width:21em}.sub .say{padding-block:clamp(20px,5vh,48px) 170px}.sub h1{font-size:clamp(36px,5vw,56px)}
+@media(max-width:600px){.sub>svg{height:250px}.sub .say{padding-bottom:270px}}
+.more{display:inline-block;margin-top:10px;padding-block:8px;font-weight:600;text-underline-offset:5px}
+#jobs{background:var(--foam);color:var(--ink)}
+#jobs article{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:14px 48px;padding-block:32px;border-top:2px solid #b9dcf0}
+#jobs article:first-child{border:0;padding-top:0}#jobs article:last-child{padding-bottom:0}
+#jobs h2{font-size:clamp(26px,3vw,34px)}#jobs b{display:block;color:var(--ocean)}
+@media(max-width:820px){#jobs article{grid-template-columns:1fr}}
+#name{background:var(--ocean)}#name svg{display:block;width:100%;height:170px;overflow:visible}
+#name p{margin-top:16px;font-size:19px}.turns{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:10px 0 36px;font-weight:600;color:var(--shallow);text-align:center}
+@media(max-width:600px){#name svg{height:100px}.turns{font-size:15px}}
+#write{background:var(--shallow);color:var(--ink)}#write .in{display:grid;grid-template-columns:1fr 1fr;gap:40px 72px;align-items:start}
+#write ul{margin:18px 0 0;padding-left:20px}#write li{margin-top:10px}
+.card{background:var(--deep);color:var(--foam);padding:32px;border-radius:10px}.card p{margin:12px 0 22px}.card #mail{background:var(--foam);color:var(--deep)}
+@media(max-width:820px){#write .in{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main data-p="home">
+<div class="hero">
+<svg viewBox="0 0 1440 860" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky-home" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06244f"/><stop offset=".6" stop-color="#1259a8"/><stop offset="1" stop-color="#5db1e4"/></linearGradient>
+<linearGradient id="sea-home" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f9bdc"/><stop offset="1" stop-color="#0b4a94"/></linearGradient>
+<linearGradient id="rock-home" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d5593"/><stop offset="1" stop-color="#06244f"/></linearGradient>
+<radialGradient id="halo-home"><stop offset="0" stop-color="#d8f1ff" stop-opacity=".5"/><stop offset="1" stop-color="#d8f1ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1440" height="600" fill="url(#sky-home)"/>
+<g fill="#dff3ff"><circle cx="760" cy="70" r="1.6"/><circle cx="905" cy="150" r="1.3"/><circle cx="1010" cy="60" r="2"/><circle cx="1330" cy="90" r="1.6"/><circle cx="1390" cy="230" r="1.4"/><circle cx="640" cy="120" r="1.3"/><circle cx="300" cy="50" r="1.5"/><circle cx="1090" cy="250" r="1.4"/><circle cx="470" cy="80" r="1.2"/><circle cx="130" cy="150" r="1.4"/></g>
+<circle cx="1200" cy="190" r="190" fill="url(#halo-home)"/><circle cx="1200" cy="190" r="62" fill="#eefaff"/>
+<g fill="#cfe9f7"><circle cx="1180" cy="172" r="13"/><circle cx="1220" cy="205" r="18"/><circle cx="1190" cy="222" r="7"/></g>
+<path d="M0 560C120 520 210 536 300 505S470 520 560 548 700 552 760 562V600H0Z" fill="#2c7cc0"/>
+<path d="M0 582C90 560 170 566 250 552S420 570 520 588V610H0Z" fill="#1b62a6"/>
+<rect y="586" width="1440" height="274" fill="url(#sea-home)"/>
+<g fill="#e4f6ff"><rect x="1128" y="598" width="144" height="4" rx="2"/><rect x="1150" y="614" width="122" height="5" rx="2.5" opacity=".85"/><rect x="1110" y="632" width="150" height="5" rx="2.5" opacity=".7"/><rect x="1160" y="652" width="104" height="6" rx="3" opacity=".6"/><rect x="1124" y="674" width="126" height="6" rx="3" opacity=".45"/></g>
+<path d="M596 640C606 596 618 566 634 540S660 498 676 506 700 540 712 578 728 620 734 640Z" fill="url(#rock-home)"/><path d="M676 506C692 512 704 552 712 578S728 620 734 640H712C706 596 694 548 676 506Z" fill="#4b93cd"/>
+<path d="M764 664C770 590 784 520 804 454 816 410 836 372 860 364S900 372 916 388 944 440 956 496 978 610 986 664Z" fill="url(#rock-home)"/><path d="M886 370C908 378 930 408 944 446S978 610 986 664H950C948 580 930 450 886 370Z" fill="#4b93cd"/><path d="M838 380C852 366 882 360 904 376 890 380 880 392 866 388S848 390 838 380Z" fill="#7cc0ea"/>
+<path d="M826 460C836 510 822 560 834 640M880 440C872 520 896 570 886 650" stroke="#06244f" stroke-width="5" fill="none" opacity=".55"/>
+<path d="M1004 656C1010 620 1022 588 1040 574S1072 584 1082 610 1096 640 1100 656Z" fill="url(#rock-home)"/><path d="M1052 574C1070 580 1078 600 1082 610S1096 640 1100 656H1080C1076 624 1068 594 1052 574Z" fill="#4b93cd"/>
+<g fill="none" stroke="#f1faff" stroke-width="5" stroke-linecap="round"><path d="M588 642C630 634 690 648 742 640"/><path d="M752 666C820 654 920 674 998 662"/><path d="M996 658C1030 650 1070 664 1108 656"/></g>
+<g class="birds" transform="translate(320 40)" fill="none" stroke="#eaf7ff" stroke-width="3.5" stroke-linecap="round"><path d="M690 330q12-12 22 0q10-12 22 0"/><path d="M742 296q9-9 17 0q8-9 17 0"/></g>
+<g class="w1"><path d="M-60 716C80 680 190 740 340 712S600 680 760 712 1020 742 1180 708 1380 690 1500 714V860H-60Z" fill="#1c6dba"/><path d="M-60 716C80 680 190 740 340 712S600 680 760 712 1020 742 1180 708 1380 690 1500 714" fill="none" stroke="#a9dcf5" stroke-width="4"/></g>
+<g class="w2"><path d="M-60 786C60 756 220 806 380 776S640 760 800 790 1080 806 1220 774 1420 766 1500 784V870H-60Z" fill="#f1faff"/><path d="M-60 800C60 772 220 820 380 792S640 776 800 806 1080 820 1220 790 1420 782 1500 800V870H-60Z" fill="#0b4a94"/></g>
+<rect y="850" width="1440" height="20" fill="#0b4a94"/>
+</svg>
+<header>
+<!-- LOGO: swap the words below for <img src="logo.svg" alt="4 Tides Marketing" height="44"> -->
+<a class="name" href="#home">4 Tides Marketing</a>
+<nav aria-label="Main"><a href="#services">What we do</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<div class="say">
+<h1>Your long videos, cut into clips people finish.</h1>
+<p>We find the best moments in podcasts, streams and everyday business footage, then turn them into short videos for TikTok, Reels and YouTube Shorts.</p>
+<a class="btn" href="#contact">Get in touch</a>
+</div>
+</div>
+<section class="band" id="work"><div class="in">
+<div class="top"><h2>Four ways we can help</h2><p>On this coast the tide turns four times most days: two highs and two lows. We help in four ways, too.</p></div>
+<div class="tide">
+<svg viewBox="0 0 1180 150" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90C50 40 90 20 130 20S330 125 430 125 620 45 720 45 900 140 1020 140 1140 110 1180 80V150H0Z" fill="#2f8fd6" opacity=".45"/><path d="M0 90C50 40 90 20 130 20S330 125 430 125 620 45 720 45 900 140 1020 140 1140 110 1180 80" fill="none" stroke="#f1faff" stroke-width="4" vector-effect="non-scaling-stroke"/></svg>
+<div><small>High tide</small><h3>Clips from long videos</h3><p>Podcasts, streams and interviews cut down to the moments worth sharing, with captions.</p></div>
+<div><small>Low tide</small><h3>Local business video</h3><p>Short, friendly videos that show coast shops, restaurants and trades at work.</p></div>
+<div><small>High tide</small><h3>Product videos</h3><p>Real people using your product on camera, made for your ads or your own pages.</p></div>
+<div><small>Low tide</small><h3>Posting for you</h3><p>Titles, captions and a steady schedule, so your pages stay active while you work.</p></div>
+</div>
+<a class="more" href="#services">See what you send and what you get</a></div></section>
+<section class="band" id="clips"><div class="in">
+<h2>One recording becomes a week of posts</h2>
+<p>You already did the hard part by hitting record. We watch the whole thing, pull the strongest moments and frame each one for a phone.</p>
+<div class="reel" role="img" aria-label="A one hour recording with four short moments marked"><i style="left:7%;width:2.4%"></i><i style="left:31%;width:3%"></i><i style="left:58%;width:2%"></i><i style="left:84%;width:2.8%"></i></div>
+<div class="time"><span>Start</span><span>One hour recording</span></div>
+<div class="cut" id="cut"></div>
+<p class="note">Example only, to show the idea. These are not client videos.</p>
+</div></section>
+<section class="band cta"><div class="in">
+<div><h2>Got a video we should see?</h2><p>Send a link and a sentence about what you want it to do.</p></div>
+<a class="btn" href="#contact">Get in touch</a>
+</div></section>
+</main>
+<main data-p="services" hidden>
+<div class="hero sub">
+<svg viewBox="0 290 1440 450" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky-services" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06244f"/><stop offset=".6" stop-color="#1259a8"/><stop offset="1" stop-color="#5db1e4"/></linearGradient>
+<linearGradient id="sea-services" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f9bdc"/><stop offset="1" stop-color="#0b4a94"/></linearGradient>
+<linearGradient id="rock-services" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d5593"/><stop offset="1" stop-color="#06244f"/></linearGradient>
+<radialGradient id="halo-services"><stop offset="0" stop-color="#d8f1ff" stop-opacity=".5"/><stop offset="1" stop-color="#d8f1ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1440" height="600" fill="url(#sky-services)"/>
+<g fill="#dff3ff"><circle cx="760" cy="70" r="1.6"/><circle cx="905" cy="150" r="1.3"/><circle cx="1010" cy="60" r="2"/><circle cx="1330" cy="90" r="1.6"/><circle cx="1390" cy="230" r="1.4"/><circle cx="640" cy="120" r="1.3"/><circle cx="300" cy="50" r="1.5"/><circle cx="1090" cy="250" r="1.4"/><circle cx="470" cy="80" r="1.2"/><circle cx="130" cy="150" r="1.4"/></g>
+<circle cx="1200" cy="190" r="190" fill="url(#halo-services)"/><circle cx="1200" cy="190" r="62" fill="#eefaff"/>
+<g fill="#cfe9f7"><circle cx="1180" cy="172" r="13"/><circle cx="1220" cy="205" r="18"/><circle cx="1190" cy="222" r="7"/></g>
+<path d="M0 560C120 520 210 536 300 505S470 520 560 548 700 552 760 562V600H0Z" fill="#2c7cc0"/>
+<path d="M0 582C90 560 170 566 250 552S420 570 520 588V610H0Z" fill="#1b62a6"/>
+<rect y="586" width="1440" height="274" fill="url(#sea-services)"/>
+<g fill="#e4f6ff"><rect x="1128" y="598" width="144" height="4" rx="2"/><rect x="1150" y="614" width="122" height="5" rx="2.5" opacity=".85"/><rect x="1110" y="632" width="150" height="5" rx="2.5" opacity=".7"/><rect x="1160" y="652" width="104" height="6" rx="3" opacity=".6"/><rect x="1124" y="674" width="126" height="6" rx="3" opacity=".45"/></g>
+<path d="M596 640C606 596 618 566 634 540S660 498 676 506 700 540 712 578 728 620 734 640Z" fill="url(#rock-services)"/><path d="M676 506C692 512 704 552 712 578S728 620 734 640H712C706 596 694 548 676 506Z" fill="#4b93cd"/>
+<path d="M764 664C770 590 784 520 804 454 816 410 836 372 860 364S900 372 916 388 944 440 956 496 978 610 986 664Z" fill="url(#rock-services)"/><path d="M886 370C908 378 930 408 944 446S978 610 986 664H950C948 580 930 450 886 370Z" fill="#4b93cd"/><path d="M838 380C852 366 882 360 904 376 890 380 880 392 866 388S848 390 838 380Z" fill="#7cc0ea"/>
+<path d="M826 460C836 510 822 560 834 640M880 440C872 520 896 570 886 650" stroke="#06244f" stroke-width="5" fill="none" opacity=".55"/>
+<path d="M1004 656C1010 620 1022 588 1040 574S1072 584 1082 610 1096 640 1100 656Z" fill="url(#rock-services)"/><path d="M1052 574C1070 580 1078 600 1082 610S1096 640 1100 656H1080C1076 624 1068 594 1052 574Z" fill="#4b93cd"/>
+<g fill="none" stroke="#f1faff" stroke-width="5" stroke-linecap="round"><path d="M588 642C630 634 690 648 742 640"/><path d="M752 666C820 654 920 674 998 662"/><path d="M996 658C1030 650 1070 664 1108 656"/></g>
+<g class="birds" transform="translate(320 40)" fill="none" stroke="#eaf7ff" stroke-width="3.5" stroke-linecap="round"><path d="M690 330q12-12 22 0q10-12 22 0"/><path d="M742 296q9-9 17 0q8-9 17 0"/></g>
+<g class="w1"><path d="M-60 716C80 680 190 740 340 712S600 680 760 712 1020 742 1180 708 1380 690 1500 714V860H-60Z" fill="#1c6dba"/><path d="M-60 716C80 680 190 740 340 712S600 680 760 712 1020 742 1180 708 1380 690 1500 714" fill="none" stroke="#a9dcf5" stroke-width="4"/></g>
+<g class="w2"><path d="M-60 786C60 756 220 806 380 776S640 760 800 790 1080 806 1220 774 1420 766 1500 784V870H-60Z" fill="#f1faff"/><path d="M-60 800C60 772 220 820 380 792S640 776 800 806 1080 820 1220 790 1420 782 1500 800V870H-60Z" fill="#0b4a94"/></g>
+<rect y="850" width="1440" height="20" fill="#0b4a94"/>
+</svg>
+<header>
+<!-- LOGO: swap the words below for <img src="logo.svg" alt="4 Tides Marketing" height="44"> -->
+<a class="name" href="#home">4 Tides Marketing</a>
+<nav aria-label="Main"><a href="#services" aria-current=page>What we do</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<div class="say">
+<h1>What we do</h1>
+<p>Four kinds of short video work. Pick one, or put a few together.</p>
+</div>
+</div>
+<section class="band" id="jobs"><div class="in"><article><div><h2>Clips from long videos</h2><p>For podcasters, streamers and anyone who talks on camera.</p></div><p><b>You send</b>A link to the full recording.</p><p><b>You get</b>Short vertical clips with captions and a strong first line.</p></article>
+<article><div><h2>Local business video</h2><p>For shops, restaurants, guides and trades on the coast.</p></div><p><b>You send</b>Phone footage, or a time for us to come by.</p><p><b>You get</b>Friendly short videos that show people what you do.</p></article>
+<article><div><h2>Product videos</h2><p>For brands that want real people on camera.</p></div><p><b>You send</b>The product and the points you want covered.</p><p><b>You get</b>Finished videos to run as ads or post on your pages.</p></article>
+<article><div><h2>Posting for you</h2><p>For anyone who never gets around to hitting post.</p></div><p><b>You send</b>Access to post, or the final say on each video.</p><p><b>You get</b>Titles, captions and a steady schedule.</p></article></div></section>
+<section class="band" id="how"><div class="in">
+<h2>How it works</h2>
+<ol>
+<li><h3>We talk</h3><p>You tell us who you want to reach and what you already have on video.</p></li>
+<li><h3>You send footage</h3><p>A link to your show, a folder of phone videos, whatever is easiest.</p></li>
+<li><h3>We cut</h3><p>We pick the moments, edit them and add captions.</p></li>
+<li><h3>You approve</h3><p>Nothing goes live until you say yes. Then you post it, or we do.</p></li>
+</ol></div></section>
+<section class="band cta"><div class="in">
+<div><h2>Got a video we should see?</h2><p>Send a link and a sentence about what you want it to do.</p></div>
+<a class="btn" href="#contact">Get in touch</a>
+</div></section>
+</main>
+<main data-p="about" hidden>
+<div class="hero sub">
+<svg viewBox="0 290 1440 450" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky-about" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06244f"/><stop offset=".6" stop-color="#1259a8"/><stop offset="1" stop-color="#5db1e4"/></linearGradient>
+<linearGradient id="sea-about" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f9bdc"/><stop offset="1" stop-color="#0b4a94"/></linearGradient>
+<linearGradient id="rock-about" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d5593"/><stop offset="1" stop-color="#06244f"/></linearGradient>
+<radialGradient id="halo-about"><stop offset="0" stop-color="#d8f1ff" stop-opacity=".5"/><stop offset="1" stop-color="#d8f1ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1440" height="600" fill="url(#sky-about)"/>
+<g fill="#dff3ff"><circle cx="760" cy="70" r="1.6"/><circle cx="905" cy="150" r="1.3"/><circle cx="1010" cy="60" r="2"/><circle cx="1330" cy="90" r="1.6"/><circle cx="1390" cy="230" r="1.4"/><circle cx="640" cy="120" r="1.3"/><circle cx="300" cy="50" r="1.5"/><circle cx="1090" cy="250" r="1.4"/><circle cx="470" cy="80" r="1.2"/><circle cx="130" cy="150" r="1.4"/></g>
+<circle cx="1200" cy="190" r="190" fill="url(#halo-about)"/><circle cx="1200" cy="190" r="62" fill="#eefaff"/>
+<g fill="#cfe9f7"><circle cx="1180" cy="172" r="13"/><circle cx="1220" cy="205" r="18"/><circle cx="1190" cy="222" r="7"/></g>
+<path d="M0 560C120 520 210 536 300 505S470 520 560 548 700 552 760 562V600H0Z" fill="#2c7cc0"/>
+<path d="M0 582C90 560 170 566 250 552S420 570 520 588V610H0Z" fill="#1b62a6"/>
+<rect y="586" width="1440" height="274" fill="url(#sea-about)"/>
+<g fill="#e4f6ff"><rect x="1128" y="598" width="144" height="4" rx="2"/><rect x="1150" y="614" width="122" height="5" rx="2.5" opacity=".85"/><rect x="1110" y="632" width="150" height="5" rx="2.5" opacity=".7"/><rect x="1160" y="652" width="104" height="6" rx="3" opacity=".6"/><rect x="1124" y="674" width="126" height="6" rx="3" opacity=".45"/></g>
+<path d="M596 640C606 596 618 566 634 540S660 498 676 506 700 540 712 578 728 620 734 640Z" fill="url(#rock-about)"/><path d="M676 506C692 512 704 552 712 578S728 620 734 640H712C706 596 694 548 676 506Z" fill="#4b93cd"/>
+<path d="M764 664C770 590 784 520 804 454 816 410 836 372 860 364S900 372 916 388 944 440 956 496 978 610 986 664Z" fill="url(#rock-about)"/><path d="M886 370C908 378 930 408 944 446S978 610 986 664H950C948 580 930 450 886 370Z" fill="#4b93cd"/><path d="M838 380C852 366 882 360 904 376 890 380 880 392 866 388S848 390 838 380Z" fill="#7cc0ea"/>
+<path d="M826 460C836 510 822 560 834 640M880 440C872 520 896 570 886 650" stroke="#06244f" stroke-width="5" fill="none" opacity=".55"/>
+<path d="M1004 656C1010 620 1022 588 1040 574S1072 584 1082 610 1096 640 1100 656Z" fill="url(#rock-about)"/><path d="M1052 574C1070 580 1078 600 1082 610S1096 640 1100 656H1080C1076 624 1068 594 1052 574Z" fill="#4b93cd"/>
+<g fill="none" stroke="#f1faff" stroke-width="5" stroke-linecap="round"><path d="M588 642C630 634 690 648 742 640"/><path d="M752 666C820 654 920 674 998 662"/><path d="M996 658C1030 650 1070 664 1108 656"/></g>
+<g class="birds" transform="translate(320 40)" fill="none" stroke="#eaf7ff" stroke-width="3.5" stroke-linecap="round"><path d="M690 330q12-12 22 0q10-12 22 0"/><path d="M742 296q9-9 17 0q8-9 17 0"/></g>
+<g class="w1"><path d="M-60 716C80 680 190 740 340 712S600 680 760 712 1020 742 1180 708 1380 690 1500 714V860H-60Z" fill="#1c6dba"/><path d="M-60 716C80 680 190 740 340 712S600 680 760 712 1020 742 1180 708 1380 690 1500 714" fill="none" stroke="#a9dcf5" stroke-width="4"/></g>
+<g class="w2"><path d="M-60 786C60 756 220 806 380 776S640 760 800 790 1080 806 1220 774 1420 766 1500 784V870H-60Z" fill="#f1faff"/><path d="M-60 800C60 772 220 820 380 792S640 776 800 806 1080 820 1220 790 1420 782 1500 800V870H-60Z" fill="#0b4a94"/></g>
+<rect y="850" width="1440" height="20" fill="#0b4a94"/>
+</svg>
+<header>
+<!-- LOGO: swap the words below for <img src="logo.svg" alt="4 Tides Marketing" height="44"> -->
+<a class="name" href="#home">4 Tides Marketing</a>
+<nav aria-label="Main"><a href="#services">What we do</a><a href="#about" aria-current=page>About</a><a href="#contact">Contact</a></nav>
+</header>
+<div class="say">
+<h1>From the southern Oregon Coast</h1>
+<p>A new marketing team built by friends who live and work here.</p>
+</div>
+</div>
+<section class="band" id="name"><div class="in">
+<svg viewBox="0 0 1180 150" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90C40 40 90 15 147 15S330 130 442 130 620 42 737 42 910 142 1032 142 1150 110 1180 85" fill="none" stroke="#f1faff" stroke-width="5" vector-effect="non-scaling-stroke"/></svg><div class="turns"><span>High</span><span>Low</span><span>High</span><span>Low</span></div>
+<h2>Why 4 Tides</h2><p>Most days on the Oregon Coast, the tide turns four times: two highs and two lows. It shows up whether anyone is watching or not. Good content works the same way, a little every day, week after week.</p>
+</div></section>
+<section class="band" id="us"><div class="in">
+<div><h2>Two friends and a small team</h2><p>4 Tides Marketing was started by two friends who live and work here. We're new, so you'll talk to the people doing the work, every time.</p><p>We're happy to work with creators anywhere and businesses right down the road.</p></div>
+<dl>
+<dt>Real views only</dt><dd>We never buy views, use bots or run fake accounts.</dd>
+<dt>Footage we're allowed to use</dt><dd>If we don't have permission, we don't cut it.</dd>
+<dt>Paid posts are labeled</dt><dd>When a post is an ad, we say so.</dd>
+</dl></div></section>
+<section class="band cta"><div class="in">
+<div><h2>Got a video we should see?</h2><p>Send a link and a sentence about what you want it to do.</p></div>
+<a class="btn" href="#contact">Get in touch</a>
+</div></section>
+</main>
+<main data-p="contact" hidden>
+<div class="hero sub">
+<svg viewBox="0 290 1440 450" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky-contact" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06244f"/><stop offset=".6" stop-color="#1259a8"/><stop offset="1" stop-color="#5db1e4"/></linearGradient>
+<linearGradient id="sea-contact" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f9bdc"/><stop offset="1" stop-color="#0b4a94"/></linearGradient>
+<linearGradient id="rock-contact" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d5593"/><stop offset="1" stop-color="#06244f"/></linearGradient>
+<radialGradient id="halo-contact"><stop offset="0" stop-color="#d8f1ff" stop-opacity=".5"/><stop offset="1" stop-color="#d8f1ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1440" height="600" fill="url(#sky-contact)"/>
+<g fill="#dff3ff"><circle cx="760" cy="70" r="1.6"/><circle cx="905" cy="150" r="1.3"/><circle cx="1010" cy="60" r="2"/><circle cx="1330" cy="90" r="1.6"/><circle cx="1390" cy="230" r="1.4"/><circle cx="640" cy="120" r="1.3"/><circle cx="300" cy="50" r="1.5"/><circle cx="1090" cy="250" r="1.4"/><circle cx="470" cy="80" r="1.2"/><circle cx="130" cy="150" r="1.4"/></g>
+<circle cx="1200" cy="190" r="190" fill="url(#halo-contact)"/><circle cx="1200" cy="190" r="62" fill="#eefaff"/>
+<g fill="#cfe9f7"><circle cx="1180" cy="172" r="13"/><circle cx="1220" cy="205" r="18"/><circle cx="1190" cy="222" r="7"/></g>
+<path d="M0 560C120 520 210 536 300 505S470 520 560 548 700 552 760 562V600H0Z" fill="#2c7cc0"/>
+<path d="M0 582C90 560 170 566 250 552S420 570 520 588V610H0Z" fill="#1b62a6"/>
+<rect y="586" width="1440" height="274" fill="url(#sea-contact)"/>
+<g fill="#e4f6ff"><rect x="1128" y="598" width="144" height="4" rx="2"/><rect x="1150" y="614" width="122" height="5" rx="2.5" opacity=".85"/><rect x="1110" y="632" width="150" height="5" rx="2.5" opacity=".7"/><rect x="1160" y="652" width="104" height="6" rx="3" opacity=".6"/><rect x="1124" y="674" width="126" height="6" rx="3" opacity=".45"/></g>
+<path d="M596 640C606 596 618 566 634 540S660 498 676 506 700 540 712 578 728 620 734 640Z" fill="url(#rock-contact)"/><path d="M676 506C692 512 704 552 712 578S728 620 734 640H712C706 596 694 548 676 506Z" fill="#4b93cd"/>
+<path d="M764 664C770 590 784 520 804 454 816 410 836 372 860 364S900 372 916 388 944 440 956 496 978 610 986 664Z" fill="url(#rock-contact)"/><path d="M886 370C908 378 930 408 944 446S978 610 986 664H950C948 580 930 450 886 370Z" fill="#4b93cd"/><path d="M838 380C852 366 882 360 904 376 890 380 880 392 866 388S848 390 838 380Z" fill="#7cc0ea"/>
+<path d="M826 460C836 510 822 560 834 640M880 440C872 520 896 570 886 650" stroke="#06244f" stroke-width="5" fill="none" opacity=".55"/>
+<path d="M1004 656C1010 620 1022 588 1040 574S1072 584 1082 610 1096 640 1100 656Z" fill="url(#rock-contact)"/><path d="M1052 574C1070 580 1078 600 1082 610S1096 640 1100 656H1080C1076 624 1068 594 1052 574Z" fill="#4b93cd"/>
+<g fill="none" stroke="#f1faff" stroke-width="5" stroke-linecap="round"><path d="M588 642C630 634 690 648 742 640"/><path d="M752 666C820 654 920 674 998 662"/><path d="M996 658C1030 650 1070 664 1108 656"/></g>
+<g class="birds" transform="translate(320 40)" fill="none" stroke="#eaf7ff" stroke-width="3.5" stroke-linecap="round"><path d="M690 330q12-12 22 0q10-12 22 0"/><path d="M742 296q9-9 17 0q8-9 17 0"/></g>
+<g class="w1"><path d="M-60 716C80 680 190 740 340 712S600 680 760 712 1020 742 1180 708 1380 690 1500 714V860H-60Z" fill="#1c6dba"/><path d="M-60 716C80 680 190 740 340 712S600 680 760 712 1020 742 1180 708 1380 690 1500 714" fill="none" stroke="#a9dcf5" stroke-width="4"/></g>
+<g class="w2"><path d="M-60 786C60 756 220 806 380 776S640 760 800 790 1080 806 1220 774 1420 766 1500 784V870H-60Z" fill="#f1faff"/><path d="M-60 800C60 772 220 820 380 792S640 776 800 806 1080 820 1220 790 1420 782 1500 800V870H-60Z" fill="#0b4a94"/></g>
+<rect y="850" width="1440" height="20" fill="#0b4a94"/>
+</svg>
+<header>
+<!-- LOGO: swap the words below for <img src="logo.svg" alt="4 Tides Marketing" height="44"> -->
+<a class="name" href="#home">4 Tides Marketing</a>
+<nav aria-label="Main"><a href="#services">What we do</a><a href="#about">About</a><a href="#contact" aria-current=page>Contact</a></nav>
+</header>
+<div class="say">
+<h1>Get in touch</h1>
+<p>Send us a link and a sentence or two. That is plenty to start.</p>
+</div>
+</div>
+<section class="band" id="write"><div class="in">
+<div><h2>What helps us help you</h2><ul><li>A link to your show, page or website</li><li>Who you want to reach</li><li>What footage you already have</li><li>When you'd like to start</li></ul></div>
+<div class="card"><h2>Email us</h2><p>Tell us what you're working on.</p><div id="reach"><strong>Our email address goes here soon.</strong></div></div>
+</div></section>
+</main>
+<footer><div class="in"><span>© 2026 4 Tides Marketing</span><span>Oregon Coast</span></div></footer>
+<script>
+{
+// CONTACT: put the business email between the quotes once it exists
+const EMAIL = "";
+if (EMAIL) {
+  const a = document.createElement("a");
+  a.id = "mail"; a.className = "btn"; a.href = "mailto:" + EMAIL; a.textContent = EMAIL;
+  document.getElementById("reach")?.replaceChildren(a);
+}
+const person = (skin, shirt) => `<path d="M22 214c4-50 26-70 58-70s54 20 58 70z" fill="${shirt}"/><rect x="68" y="118" width="24" height="36" rx="10" fill="${skin}"/><circle cx="80" cy="98" r="31" fill="${skin}"/><path d="M48 96c-2-32 18-44 34-43 20 0 33 16 30 41-10-6-14-16-18-22-10 12-30 14-46 24z" fill="#0a2140"/>`;
+const mic = `<path d="M118 214v-52" stroke="#041b3b" stroke-width="5"/><rect x="108" y="126" width="20" height="38" rx="10" fill="#041b3b"/>`;
+const cup = `<path d="M38 128h70v44a26 26 0 0 1-26 26H64a26 26 0 0 1-26-26z" fill="#f1faff"/><path d="M108 138h10a14 14 0 0 1 0 30h-10" fill="none" stroke="#f1faff" stroke-width="8"/><path d="M58 112c-8-14 8-20 0-36M84 112c-8-14 8-20 0-36" fill="none" stroke="#f1faff" stroke-width="5" stroke-linecap="round"/><rect y="198" width="160" height="16" fill="#06244f"/>`;
+const boat = `<path d="M26 166h108l-18 32H46z" fill="#f1faff"/><path d="M62 166v-34h34v34z" fill="#a9dcf5"/><path d="M79 132V78M79 84l38 44" stroke="#f1faff" stroke-width="5"/><path d="M0 192q20-12 40 0t40 0 40 0 40 0v30H0z" fill="#06244f"/>`;
+const clips = [
+  ["The hook", "The line that stops the scroll", "#2f8fd6", person("#c98f6b", "#06244f") + mic, "Wait, say that again"],
+  ["The story", "A moment that stands on its own", "#0b4a94", boat, "So the engine quits"],
+  ["The useful bit", "One tip people save", "#1c6dba", cup, "Try this tomorrow"],
+  ["The laugh", "The part friends send around", "#5db1e4", person("#8a5a3c", "#0b4a94") + mic, "I was not ready"]
+];
+const cut = document.getElementById("cut");
+if (cut) cut.innerHTML = clips.map(([t, d, bg, art, cap]) =>
+  `<figure><svg viewBox="0 0 160 284" role="img" aria-label="Example clip: ${t}"><rect width="160" height="284" fill="${bg}"/>${art}<rect y="213" width="160" height="71" fill="#06244f"/><text x="80" y="245" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="800" font-size="14.5" fill="#f1faff">${cap}</text><rect x="14" y="264" width="132" height="4" rx="2" fill="#2a5d98"/><rect x="14" y="264" width="54" height="4" rx="2" fill="#a9dcf5"/></svg><figcaption>${t}<span>${d}</span></figcaption></figure>`).join("");
+}
+{
+const show = () => {
+  const id = location.hash.slice(1), k = document.querySelector(`main[data-p="${CSS.escape(id)}"]`) ? id : "home";
+  for (const m of document.querySelectorAll("main")) m.hidden = m.dataset.p !== k;
+  scrollTo({top: 0, behavior: "instant"});
+};
+addEventListener("hashchange", show); show();
+}
+</script>
+</body>
+</html>
