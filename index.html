@@ -7,6 +7,10 @@
 <meta name="description" content="Short video and clipping from the southern Oregon Coast. We turn podcasts, streams and business footage into short videos for TikTok, Reels and YouTube Shorts.">
 <meta property="og:title" content="4 Tides Marketing">
 <meta property="og:description" content="Short video and clipping from the southern Oregon Coast. We turn podcasts, streams and business footage into short videos for TikTok, Reels and YouTube Shorts.">
+<meta property="og:image" content="https://4tidesmarketing.com/share.png">
+<meta property="og:url" content="https://4tidesmarketing.com/">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@600;800&display=swap" rel="stylesheet">
 <style>
@@ -28,7 +32,7 @@ nav [aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-
 .hero>svg{position:absolute;inset:0;width:100%;height:100%}
 .hero header,.hero .say{position:relative;width:100%;max-width:1260px;margin:0 auto;padding-inline:max(3vw,18px)}
 header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 28px;padding-block:18px}
-.name{font-size:25px;text-decoration:none}
+.name{font-size:25px;text-decoration:none}.name img{display:block;height:62px;width:auto}
 nav{display:flex;gap:24px}nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .say{padding-top:clamp(28px,7vh,84px);padding-bottom:300px}
 h1{font-size:clamp(38px,6vw,68px);max-width:11.5em}
@@ -117,8 +121,7 @@ footer{background:var(--deep);padding:26px max(5vw,18px)}footer div{display:flex
 <rect y="850" width="1440" height="20" fill="#0b4a94"/>
 </svg>
 <header>
-<!-- LOGO: swap the words below for <img src="logo.svg" alt="4 Tides Marketing" height="44"> -->
-<a class="name" href="#home">4 Tides Marketing</a>
+<a class="name" href="#home"><img src="logo-light.png" alt="4 Tides Marketing" width="195" height="62"></a>
 <nav aria-label="Main"><a href="#services">What we do</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </header>
 <div class="say">
@@ -178,8 +181,7 @@ footer{background:var(--deep);padding:26px max(5vw,18px)}footer div{display:flex
 <rect y="850" width="1440" height="20" fill="#0b4a94"/>
 </svg>
 <header>
-<!-- LOGO: swap the words below for <img src="logo.svg" alt="4 Tides Marketing" height="44"> -->
-<a class="name" href="#home">4 Tides Marketing</a>
+<a class="name" href="#home"><img src="logo-light.png" alt="4 Tides Marketing" width="195" height="62"></a>
 <nav aria-label="Main"><a href="#services" aria-current=page>What we do</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </header>
 <div class="say">
@@ -232,8 +234,7 @@ footer{background:var(--deep);padding:26px max(5vw,18px)}footer div{display:flex
 <rect y="850" width="1440" height="20" fill="#0b4a94"/>
 </svg>
 <header>
-<!-- LOGO: swap the words below for <img src="logo.svg" alt="4 Tides Marketing" height="44"> -->
-<a class="name" href="#home">4 Tides Marketing</a>
+<a class="name" href="#home"><img src="logo-light.png" alt="4 Tides Marketing" width="195" height="62"></a>
 <nav aria-label="Main"><a href="#services">What we do</a><a href="#about" aria-current=page>About</a><a href="#contact">Contact</a></nav>
 </header>
 <div class="say">
@@ -285,8 +286,7 @@ footer{background:var(--deep);padding:26px max(5vw,18px)}footer div{display:flex
 <rect y="850" width="1440" height="20" fill="#0b4a94"/>
 </svg>
 <header>
-<!-- LOGO: swap the words below for <img src="logo.svg" alt="4 Tides Marketing" height="44"> -->
-<a class="name" href="#home">4 Tides Marketing</a>
+<a class="name" href="#home"><img src="logo-light.png" alt="4 Tides Marketing" width="195" height="62"></a>
 <nav aria-label="Main"><a href="#services">What we do</a><a href="#about">About</a><a href="#contact" aria-current=page>Contact</a></nav>
 </header>
 <div class="say">
@@ -296,19 +296,12 @@ footer{background:var(--deep);padding:26px max(5vw,18px)}footer div{display:flex
 </div>
 <section class="band" id="write"><div class="in">
 <div><h2>What helps us help you</h2><ul><li>A link to your show, page or website</li><li>Who you want to reach</li><li>What footage you already have</li><li>When you'd like to start</li></ul></div>
-<div class="card"><h2>Email us</h2><p>Tell us what you're working on.</p><div id="reach"><strong>Our email address goes here soon.</strong></div></div>
+<div class="card"><h2>Email us</h2><p>Tell us what you're working on.</p><div id="reach"><a id="mail" class="btn" href="mailto:4TidesMarketing@gmail.com">4TidesMarketing@gmail.com</a></div></div>
 </div></section>
 </main>
 <footer><div class="in"><span>© 2026 4 Tides Marketing</span><span>Oregon Coast</span></div></footer>
 <script>
 {
-// CONTACT: put the business email between the quotes once it exists
-const EMAIL = "";
-if (EMAIL) {
-  const a = document.createElement("a");
-  a.id = "mail"; a.className = "btn"; a.href = "mailto:" + EMAIL; a.textContent = EMAIL;
-  document.getElementById("reach")?.replaceChildren(a);
-}
 const person = (skin, shirt) => `<path d="M22 214c4-50 26-70 58-70s54 20 58 70z" fill="${shirt}"/><rect x="68" y="118" width="24" height="36" rx="10" fill="${skin}"/><circle cx="80" cy="98" r="31" fill="${skin}"/><path d="M48 96c-2-32 18-44 34-43 20 0 33 16 30 41-10-6-14-16-18-22-10 12-30 14-46 24z" fill="#0a2140"/>`;
 const mic = `<path d="M118 214v-52" stroke="#041b3b" stroke-width="5"/><rect x="108" y="126" width="20" height="38" rx="10" fill="#041b3b"/>`;
 const cup = `<path d="M38 128h70v44a26 26 0 0 1-26 26H64a26 26 0 0 1-26-26z" fill="#f1faff"/><path d="M108 138h10a14 14 0 0 1 0 30h-10" fill="none" stroke="#f1faff" stroke-width="8"/><path d="M58 112c-8-14 8-20 0-36M84 112c-8-14 8-20 0-36" fill="none" stroke="#f1faff" stroke-width="5" stroke-linecap="round"/><rect y="198" width="160" height="16" fill="#06244f"/>`;
